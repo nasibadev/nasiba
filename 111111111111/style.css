@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  background: #222;
+  width: 800px;   
+  height: 500px;  
+  position: relative;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background: red;
+  position: absolute;
+  animation: nasiba 12s linear infinite ;
+}
+
+@keyframes nasiba {
+
+  0% {
+    top: 0px;
+    left: 0px;
+    background: red;
+  }
+
+  
+  25% {
+    top: 0px;
+    left: 700px; 
+    background: blue;
+  }
+
+  
+  50% {
+    top: 400px; 
+    left: 700px;
+    background: green;
+  }
+
+  
+  75% {
+    top: 400px;
+    left: 0px;
+    background: yellow;
+  }
+
+  
+  100% {
+    top: 0px;
+    left: 0px;
+    background: red;
+  }
+}
